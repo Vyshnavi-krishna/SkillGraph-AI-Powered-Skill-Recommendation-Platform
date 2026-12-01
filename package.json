@@ -1,3 +1,4 @@
+
 {
   "name": "skillgraph",
   "version": "1.0.0",
@@ -17,7 +18,8 @@
     "test:frontend": "npm test --prefix frontend",
     "test:ml": "node scripts/test-ml.js",
     "lint": "npm run lint --prefix backend && npm run lint --prefix frontend",
-    "screenshots": "node scripts/screenshots.mjs"
+    "screenshots": "node scripts/screenshots.mjs",
+    "build": "npm run build --prefix frontend"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
